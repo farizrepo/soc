@@ -130,4 +130,84 @@ Scanning for network and script IOCs using Database Filters...
 [6] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
   [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
 ------------------------------------------------------------
+[1] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [SCRIPT_ARTIFACT]: Kansa.ps1, kansa.ps1
+------------------------------------------------------------
+[2] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[3] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/IECompatData/iecompatdata.xml
+  [URL]: http://microsoft.com/IE/IECompatData, http://www.bing.com/bingbot.htm), http://www.w3.org/2001/XMLSchema-instance
+------------------------------------------------------------
+[4] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/Tiles/pin-314712940/msapplication.xml
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[5] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [URL]: http://network-monitor.soft/updates/agent.ps1, http://37.55.77.187/updates/agent.ps1, http://network-monitoring.soft/updates/agent.ps1
+  [EXTERNAL_IP]: 37.55.77.187
+  [SCRIPT_ARTIFACT]: netdiag.ps1, agent.ps1
+------------------------------------------------------------
+[6] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[1] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [SCRIPT_ARTIFACT]: Kansa.ps1, kansa.ps1
+------------------------------------------------------------
+[2] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[3] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/IECompatData/iecompatdata.xml
+  [URL]: http://microsoft.com/IE/IECompatData, http://www.bing.com/bingbot.htm), http://www.w3.org/2001/XMLSchema-instance
+------------------------------------------------------------
+[4] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/Tiles/pin-314712940/msapplication.xml
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[5] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [URL]: http://network-monitor.soft/updates/agent.ps1, http://37.55.77.187/updates/agent.ps1, http://network-monitoring.soft/updates/agent.ps1
+  [EXTERNAL_IP]: 37.55.77.187
+  [SCRIPT_ARTIFACT]: netdiag.ps1, agent.ps1
+------------------------------------------------------------
+[6] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[1] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [SCRIPT_ARTIFACT]: Kansa.ps1, kansa.ps1
+------------------------------------------------------------
+[2] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[3] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/IECompatData/iecompatdata.xml
+  [URL]: http://microsoft.com/IE/IECompatData, http://www.bing.com/bingbot.htm), http://www.w3.org/2001/XMLSchema-instance
+------------------------------------------------------------
+[4] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/Tiles/pin-314712940/msapplication.xml
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[5] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [URL]: http://network-monitor.soft/updates/agent.ps1, http://37.55.77.187/updates/agent.ps1, http://network-monitoring.soft/updates/agent.ps1
+  [EXTERNAL_IP]: 37.55.77.187
+  [SCRIPT_ARTIFACT]: netdiag.ps1, agent.ps1
+------------------------------------------------------------
+[6] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[1] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [SCRIPT_ARTIFACT]: Kansa.ps1, kansa.ps1
+------------------------------------------------------------
+[2] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[3] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/IECompatData/iecompatdata.xml
+  [URL]: http://microsoft.com/IE/IECompatData, http://www.bing.com/bingbot.htm), http://www.w3.org/2001/XMLSchema-instance
+------------------------------------------------------------
+[4] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/Administrator/AppData/Local/Microsoft/Internet Explorer/Tiles/pin-314712940/msapplication.xml
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
+[5] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadline/ConsoleHost_history.txt
+  [URL]: http://network-monitor.soft/updates/agent.ps1, http://37.55.77.187/updates/agent.ps1, http://network-monitoring.soft/updates/agent.ps1
+  [EXTERNAL_IP]: 37.55.77.187
+  [SCRIPT_ARTIFACT]: netdiag.ps1, agent.ps1
+------------------------------------------------------------
+[6] FILE: Kape_Collection/2026-12-05T170041_KAPE_Result/C/Users/m.carter/AppData/Local/Microsoft/Internet Explorer/brndlog.txt
+  [URL]: http://go.microsoft.com/fwlink/p/?LinkId=255142
+------------------------------------------------------------
 ```
